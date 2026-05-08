@@ -1,0 +1,12 @@
+{
+  "pullRequests": [
+    { "id": "pr_1", "devId": "dev_01", "openedAt": "2026-04-01T10:00:00Z", "mergedAt": "2026-04-02T14:00:00Z" },
+    { "id": "pr_2", "devId": "dev_01", "openedAt": "2026-04-05T09:00:00Z", "mergedAt": "2026-04-05T17:00:00Z" }
+  ],
+  "issues": [
+    { "id": "jira_1", "devId": "dev_01", "status": "Done", "inProgressAt": "2026-04-01T08:00:00Z", "doneAt": "2026-04-03T12:00:00Z" }
+  ],
+  "deployments": [
+    { "id": "dep_1", "timestamp": "2026-04-03T16:00:00Z", "status": "Success" }
+  ]
+}
